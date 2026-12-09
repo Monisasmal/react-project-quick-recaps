@@ -13,21 +13,6 @@ I use this to quickly revise before interviews.
 **Tech Stack Used:**  
 React | React Router | Tailwind / MUI | Axios | Context / Redux | Hooks
 
-**One-Line Summary:**  
-...
 
-**Key Features:**  
--  
--  
--  
--  
--  
 
-**Your Contribution:**  
-...
-
-**Why these technologies were used:**  
-...
-
-**Challenges & Solutions:**  
-...
+## Author 🙋‍♀️ - Manaswini Sasmal 
