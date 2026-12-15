@@ -21,5 +21,6 @@ React | React Router | Tailwind / MUI | Axios | Context / Redux | Hooks
 
 👩‍💻 Frontend Developer | React Enthusiast
 
-
 🔗 Portfolio - https://manaswini-portfolio.vercel.app/
+
+📧 manaswinisasmal5597@gmail.com
